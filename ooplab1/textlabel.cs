@@ -56,7 +56,6 @@ namespace ooplab1
             set { _isItalic = value; }
         }
 
-        //
 
         public textlabeL()
         {

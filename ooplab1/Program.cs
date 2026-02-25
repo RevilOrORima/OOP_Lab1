@@ -50,14 +50,22 @@ namespace ooplab1
             Console.WriteLine();
 
             Console.WriteLine("Progarm` end");
-            Console.WriteLine("Я устал, дайти мне мои баллы");
+            Console.WriteLine("Я устал, дайти мне баллы плиз");
             Console.ReadKey();
         }
     }
 }
 
 
+//using ooplab1;
+//Animal animal = new Animal("Name");
+//animal.Vois();
 
+//Dog dog = new Dog("Bobic");
+//dog.Vois();
+
+//Cat cat = new Cat("Bars");
+//cat.Vois();
 
 
 
